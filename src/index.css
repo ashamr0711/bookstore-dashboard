@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+    /* Define the custom colors here so Tailwind recognizes them */
+    --color-brand-cream: #F4F1EA;
+    --color-brand-paper: #FDFCFB;
+    --color-brand-gold: #E6B352;
+
+    /* Define the custom fonts */
+    --font-serif: "Playfair Display", serif;
+    --font-sans: "Inter", sans-serif;
+}
+
+/* Import fonts from Google */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+@layer base {
+    body {
+        /* Now this class will work perfectly */
+        @apply bg-brand-paper text-slate-900 font-sans antialiased;
+    }
+}
